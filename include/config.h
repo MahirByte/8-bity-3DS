@@ -1,0 +1,13 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define SCREEN_SIZE 999
+#define FRAMEBUFFER_SIZE (SCREEN_SIZE * SCREEN_SIZE)
+#define TEXT_COLS (SCREEN_SIZE / 8)
+#define TEXT_ROWS (SCREEN_SIZE / 8)
+
+#define RAM_SIZE 65536
+#define MAX_ROM_SIZE 32768
+#define VIDEO_BASE 0x9000
+
+#endif
